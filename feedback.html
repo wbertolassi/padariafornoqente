@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Feedback</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/reset.css">
+</head>
+
+<body class="feedback">
+    <h1>Feedback</h1>
+
+    <form action="/feedback" method="post">
+        
+        <fieldset class="forms">
+            <legend><h2>Seus Dados</h2></legend>
+
+            <label for="nome">Nome Completo: <br>
+                <input type="text" name="nome_contato" id="nome" placeholder="nome completo">
+            </label><br><br>
+
+            <label for="email">E-mail: <br>
+                <input type="email" name="email_contato" id="email" placeholder="seu.email@exemplo.com">
+            </label><br><br>
+            
+            <label>Produto/Serviço</label>
+                <select name="produto/servico" id="assunto" required>
+                <option value="">-- Selecione --</option>
+                <option value="">Pães</option>
+                <option value="duvida">Doces</option>
+                <option value="pedido">Salgados</option>
+                <option value="sugestao">Atendimento</option>
+                <option value="sugestao">Limpeza</option>
+                <option value="sugestao">Preço</option>
+                </select><br><br>
+
+            <p>Avaliação</p>
+            <label><input type="radio" name="avaliação" id="avaliação" value="Excelente" required>Excelente</label><br>
+            <label><input type="radio" name="avaliação" id="avaliação" value="Bom" required>Bom</label><br>
+            <label><input type="radio" name="avaliação" id="avaliação" value="Ruim" required>Ruim</label><br>
+        </fieldset>
+
+        <br>
+
+        <button class="botao" type="submit">Enviar</button>
+        <button class="botao" type="reset">Limpar</button>
+
+    </form>        
+       
+</body>
+</html>

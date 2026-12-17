@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width", initial-scale="1.0">
+    <title>Padaria do Bairro</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="container">
+<header class="header">
+    <div class="area-logo">
+        <img class="logo" src="images/logo/logo-da-padariaIII.jpg" alt="logo da padaria">
+    </div>
+
+    <!-- A nav precisa estar AQUI DENTRO para o flex do header funcionar nela -->
+    <nav class="nav">
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <!-- Botão para abrir o Menu Lateral -->
+    <button id="btn-abrir-menu" class="btn-menu-lateral" aria-label="Abrir menu lateral">
+        ☰ Mais
+    </button>
+</header>
+        
+    <main>
+        <section class="hero">
+            <div class="hero-conteudo">
+                <h1>Padaria Forno Quente</h1>
+                <p>Tradição e sabor que aquecem o coração desde 1982.</p>
+                <a href="#cardapio" class="btn-destaque">Ver Cardápio</a>
+            </div>
+        </section>
+        
+        <section class="historia">
+            <h2>Nossa História</h2>
+            <p>Fundada em 1982 em São Paulo.</p><br>
+            <h3>Nossa Missão</h3>
+            <p>Oferecer produtos de panificação de alta qualidade.</p>
+        </section>
+
+        <section class="produtos">
+            <h2>Nossos produtos</h2>
+            
+            <div class="lista-produtos">
+                <div class="item">
+                    <img src="images/produtos/baguete.png" alt="baguete" title="baguete" width="100" height="100">
+                    <p>baguete tradicional especial, textura macia</p>
+                </div>
+            
+                <div class="item">
+                    <img src="images/produtos/croassaint.png" alt="croassaint" title="croassaint" width="100" height="100">
+                    <p>croassaint especial, sabores de frango e de calabresa</p>
+                </div>
+            
+                <div class="item">
+                    <img src="images/produtos/fatia-de-bolo.png" alt="fatia de bolo" title="fatia-de-bolo" width="100" height="100">
+                    <p>fatias de bolo deliciosos, sabores abacaxi, ninho e goiaba</p>
+                </div>
+            
+                <div class="item">
+                    <img src="images/produtos/rosquinha.png" alt="rosquinha" title="rosquinha" width="100" height="100">
+                    <p>rosquinha especial, textura macia, com cobertura de doce de leite</p>
+                </div>
+            </div>           
+        </section>
+
+        <section id="cardapio" class="cardapio">
+            <h2>Nosso Cardápio</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Categoria</th>
+                        <th>Produtos</th>
+                        <th>Preços</th>
+                        <th>Descrição</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Pães</td>
+                        <td>
+                            <ul>
+                                <li>Pão francês<button>Comprar</button></li>
+                                <li>Pão de milho<button>Comprar</button></li>
+                                <li>Pão de torresmo<button>Comprar</button></li>
+                            </ul>
+                        </td>
+                       <td>
+                            <ul>
+                                <li>R$ 1,20</li>
+                                <li>R$ 3,00</li>
+                                <li>R$ 3,50</li>
+                            </ul>
+                        </td>
+                         <td>Sempre frescos.</td>
+                    </tr>
+                    <tr>
+                        <td>Doces</td>
+                        <td>
+                            <ul>
+                                <li>Bolo de Chocolate<button>Comprar</button></li>   
+                                <li>Torta de Morango<button>Comprar</button></li>
+                                <li>Torta de Abacaxi<button>Comprar</button></li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li>R$ 4,00</li>
+                                <li>R$ 5,00</li>
+                                <li>R$ 5,00</li>
+                            </ul>
+                        </td>
+                        <td>Sabores tradicionais e deliciosos.</td>
+                    </tr>
+                    <tr>
+                        <td>Salgados</td>
+                        <td>
+                            <ul>
+                                <li>Coxinha<button>Comprar</button></li>
+                                <li>Pastel de Queijo<button>Comprar</button></li>
+                                <li>Esfirra<button>Comprar</button></li>
+                            </ul>
+                        </td>
+                        <td>
+                            <ul>
+                                <li>R$ 5,00</li>
+                                <li>R$ 5,00</li>
+                                <li>R$ 6,00</li>
+                            </ul>
+                        </td>
+                        <td>Os mais saborosas da cidade.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="ambiente">
+            <h2>Nosso ambiente</h2>
+
+            
+            <div class="item">
+                <img src="images/ambiente/ambiente-cafe.png" alt="bancada com pessos e xícaras de café" title="nossa bancada para café" width="300" height="200">
+                <p>área de degustação.</p>
+            </div><br>
+
+            <div class="item">
+                <img src="images/ambiente/ambiente-pessoas.png" alt="mesa para reunão" title="mesa com pessoas reunidas" width="300" height="200">
+                <p>pessoas reunidas, desfrutando nossos produtos.</p>
+            </div><br>
+        </section>
+
+            <div class="midia-grid">
+            <section class="tradicao">
+                <h2>Conheça nossa tradição</h2>
+                <video src="video/video-institucional.mp4" controls width="560" height="320"></video>
+            </section>
+
+            <section class="arte">
+                <h2>Arte da panificação</h2>
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/BVY_yumzGYI?si=xOdEE-hILn9pc774&amp;controls=0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </section>
+            </div>
+
+        <section class="diferenciais">
+            <h2>Nossos Diferenciais</h2>
+<br>
+            <ul>
+                <li>Ingredientes frescos diários</li>
+                <li>Receitas tradicionais</li>
+                <li>Atendimento personalizado</li>
+            </ul>
+        </section>
+
+        <section class="localizacao">
+            <h2>Localização e Horários</h2>
+            <p>Estamos localizados na Rua Pires do Céu, 555 - Centro, São Paulo/SP.</p>
+
+            
+            <h3>Horário de Funcionamento</h3>
+            <ol>
+                <li>Segunda a Sexta: 6h às 19h</li>
+                <li>Sábado: 6h às 18h</li>
+                <li>Domingo: 7h às 12h</li>
+            </ol>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>2026 Padaria do Bairro. Todos os direitos reservados.</p>
+        <p>Desenvolvido com carinho para quem ama pães gostos e doces bem doces.</p>
+    </footer>
+
+<!-- DENTRO DO SEU <header class="header"> EXISTENTE -->
+<header class="header">
+    <div class="area-logo">
+        <img class="logo" src="images/logo/logo-da-padariaIII.jpg" alt="logo da padaria">
+    </div>
+
+    <nav class="nav">
+        <ul>
+            <li><a href="contato.html">Contato</a></li>
+            <li><a href="cadastro.html">Cadastro</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+            <li><a href="feedback.html">Feedback</a></li>
+        </ul>
+    </nav>
+
+    <!-- Botão para abrir o Menu Lateral -->
+    <button id="btn-abrir-menu" class="btn-menu-lateral" aria-label="Abrir menu lateral">
+        ☰ Mais
+    </button>
+</header>
+
+<!-- ========================================================= -->
+<!-- COLE ESTE BLOCO ANTES DE FECHAR O </body>                 -->
+<!-- ========================================================= -->
+
+<!-- 1. MENU LATERAL COM FUNDO MODAL (OVERLAY) -->
+<div id="modal-overlay" class="modal-overlay"></div>
+
+<aside id="menu-lateral" class="menu-lateral">
+    <div class="menu-lateral-topo">
+        <h3>Forno Quente</h3>
+        <button id="btn-fechar-menu" class="btn-fechar" aria-label="Fechar menu">&times;</button>
+    </div>
+    <ul class="menu-lateral-links">
+        <li><a href="#cardapio">Cardápio Completo</a></li>
+        <li><a href="pedidos.html">Encomendas & Pedidos</a></li>
+        <li><a href="cadastro.html">Clube de Vantagens</a></li>
+        <li><a href="contato.html">Fale Conosco</a></li>
+        <li><a href="feedback.html">Deixe seu Feedback</a></li>
+    </ul>
+</aside>
+
+<!-- 2. BOTÃO VOLTAR AO TOPO -->
+<button id="btn-topo" class="btn-topo" title="Voltar ao topo" aria-label="Voltar ao topo">
+    &#8679;
+</button>
+
+<!-- 3. BOTÃO FLUTUANTE DO WHATSAPP -->
+<a href="https://wa.me/5511999999999?text=Olá!%20Gostaria%20de%20fazer%20um%20pedido%20na%20Padaria%20Forno%20Quente." 
+   class="btn-whatsapp" 
+   target="_blank" 
+   rel="noopener noreferrer" 
+   title="Pedir pelo WhatsApp"
+   aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 32 32" width="32" height="32" fill="#ffffff">
+        <path d="M16.004 2.667C8.64 2.667 2.667 8.64 2.667 16c0 2.352.613 4.647 1.779 6.669L2.56 29.44l6.947-1.821A13.27 13.27 0 0 0 16.004 29.333c7.363 0 13.333-5.97 13.333-13.333S23.367 2.667 16.004 2.667zm7.768 18.887c-.325.915-1.888 1.751-2.613 1.861-.667.101-1.512.144-2.441-.152-.565-.179-1.291-.419-2.219-.82-3.904-1.685-6.453-5.616-6.648-5.875-.195-.26-1.587-2.111-1.587-4.027 0-1.915 1.003-2.856 1.359-3.245.356-.389.779-.487 1.039-.487.26 0 .519.003.747.013.239.011.56-.091.876.668.325.779 1.104 2.695 1.201 2.89.097.195.162.422.032.681-.13.26-.195.422-.389.649-.195.227-.409.508-.584.681-.195.195-.398.406-.171.795.227.389 1.009 1.665 2.167 2.697 1.488 1.327 2.743 1.738 3.132 1.933.389.195.616.162.843-.097.227-.26.973-1.135 1.233-1.525.26-.389.519-.325.876-.195.357.13 2.271 1.071 2.66 1.265.389.195.649.292.746.454.098.163.098.942-.227 1.857z"/>
+    </svg>
+</a>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

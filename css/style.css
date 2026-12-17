@@ -1,0 +1,554 @@
+:root {
+    --espresso: #1a100b;
+    --border: #e5d5c1;
+    --radius-sm: 10px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+    background-color: #fcefe5;
+    max-width: 1400px;
+    padding: 20px 20px;
+    border: 30px solid rgb(204, 205, 193);
+    margin: 10px 10px;
+}
+
+.header {
+    position: fixed;
+    top: 0;                         /* Cola no topo da tela */
+    left: 0;                        /* Cola na borda esquerda */
+    width: 100%;                    /* Faz ocupar toda a largura de ponta a ponta */
+    box-sizing: border-box;         /* Inclui o padding dentro dos 100% para não vazar na direita */
+    z-index: 1000;                  /* Garante que o header fique sempre por cima do resto do site */
+
+    background-color: rgb(245, 224, 202);
+    padding: 8px 30px;
+    border-bottom: 4px solid #ccc;
+    
+    display: flex;
+    justify-content: space-between; /* Joga a logo para a esquerda e a nav para a direita */
+    align-items: center;
+}
+
+.logo {
+    display: block;
+    width: auto;
+    margin-left: 50px;
+    height: 140px;
+}
+
+.nav {
+    overflow: hidden;
+    background-color: #e0dbdb;
+    margin-left: 10px;
+}
+
+.nav ul {
+    list-style-type: none; /* Remove marcadores de lista */
+    margin: 0;
+    padding: 0;
+    display: flex; /* Usa flexbox para alinhar itens */
+    justify-content: center; /* Centraliza os itens na barra */
+}
+
+.nav li a {
+    display: block; /* Faz o link ocupar todo o espaço do item */
+    color: rgb(224, 155, 4);
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none; /* Remove sublinhado */
+    transition: background-color 0.3s, color 0.3s; /* Transição suave */
+}
+
+a:hover {
+    background-color: #bfc7c4b9;
+    cursor: pointer;
+}
+
+h1, h2, h3 {
+    color: var(--espresso);
+    font-family: "Cormorant Garamond", "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+    text-align: center;
+}
+
+h2 {
+    padding-bottom: 10px;
+}
+
+p, li, td {
+    color: var(--espresso);
+    font-family: "Cormorant Garamond", "Plus Jakarta Sans", "Segoe UI", Arial, sans-serif;
+}
+
+/* --- ESTILIZAÇÃO DO HERO (BANNER PRINCIPAL) --- */
+
+.hero {
+  min-height: 90vh; /* Ocupa 75% da altura da tela */
+  padding: 40px 20px;
+
+  /* Imagem de fundo + camada escura por cima para o texto branco ter leitura */
+  background-image: linear-gradient(rgba(35, 18, 8, 0.65), rgba(35, 18, 8, 0.65)), 
+                    url('../images/ambiente/ambiente-cafe.png'); /* Troque pelo caminho da sua foto de banner */
+  background-size: cover;      /* Preenche todo o espaço sem distorcer */
+  background-position: center; /* Centraliza a foto */
+
+  /* Centraliza o conteúdo no meio do banner */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.hero-conteudo {
+  max-width: 700px;
+}
+
+.hero-conteudo h1 {
+  font-size: 3rem;
+  margin-bottom: 16px;
+  color: #fff8ee;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5); /* Sombra leve para destacar o título */
+}
+
+.hero-conteudo p {
+  font-size: 1.3rem;
+  margin-bottom: 32px;
+  color: #f3e5d8;
+}
+
+.btn-destaque {
+  display: inline-block;
+  background-color: #d97724; /* Laranja quente igual ao da logo */
+  color: #ffffff;
+  padding: 15px 35px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-destaque:hover {
+  background-color: #b85d14; /* Escurece um pouco ao passar o mouse */
+  transform: translateY(-2px); /* Dá um leve efeito de elevação */
+}
+
+.cadastro,
+.contato,
+.feedback,
+.pedidos,
+.historia,
+
+.ambiente,
+.arte,
+.diferenciais,
+.tradicao,
+.produtos,
+.localizacao {
+    background-color: rgb(245, 224, 202);
+    max-width: 1600px;
+    padding: 10px 10px;
+    border: 30px solid rgb(204, 205, 193);
+    margin: 20px auto;
+}
+
+.cardapio {
+    display: flex;
+}
+
+.produtos {
+    margin: 30px;
+}
+
+.produtos h2 {
+    margin: 20px;
+}
+
+.lista-produtos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 24px;
+}
+
+.item {
+    display: flex;
+    flex-direction:row;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 180px;
+    gap: 8px;
+}
+
+.item img {
+    display: block;         /* evita espaço extra na base da imagem */
+}
+
+.item p {
+    flex-basis: 100%;       /* força o parágrafo a ir para a próxima linha */
+    margin: 0;
+    text-align: center;     /* alinha o texto dentro da linha dele */
+}
+
+.midia-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr)); /* duas colunas iguais no desktop */
+    gap: 24px;
+    max-width: 1600px;
+    margin: 20px auto;
+}
+
+.midia-grid .tradicao,
+.midia-grid .arte {
+    margin: 0;
+    width: 100%;
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    justify-items: center;
+    align-content: start;
+    gap: 16px;
+}
+
+.tradicao h2,
+.arte h2 {
+    margin: 0;
+    text-align: center;
+}
+
+.tradicao video,
+.arte iframe {
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    display: block;
+}
+
+/* Em telas menores, volta para 1 coluna para não apertar os vídeos */
+@media (max-width: 768px) {
+    .midia-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.pedidos h3 {
+    text-align: left;
+}
+
+.ambiente {
+    text-align: center;
+}
+
+.tradicao,
+.arte {
+    text-align: center;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 8px auto;
+}
+
+th,
+td {
+  border: 1px solid var(--espresso);
+  padding: 8px 20px;
+  text-align: left;
+}
+
+/* Garante que o container da tabela alinhe os itens no topo */
+.cardapio td {
+    vertical-align: top;
+    padding: 10px;
+}
+
+/* Faz com que cada linha da lista (li) tenha exatamente a mesma altura nas duas colunas */
+.cardapio td ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Cada item da lista de cardápio e preços */
+.cardapio td li {
+    display: flex;
+    align-items: center;
+    height: 40px; /* Altura fixa para cada linha de item garante que fiquem iguaizinhas! */
+    box-sizing: border-box;
+}
+
+/* Coluna de cardápio: joga o botão para a direita */
+.cardapio td:nth-child(2) li {
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.cardapio td:nth-child(2) li > button {
+    padding: 4px 8px;
+}
+
+.diferenciais ul {
+  padding: 8px 20px;
+}
+
+.localizacao ol {
+  padding: 8px 20px;
+}
+
+.localizacao h2 {
+    padding-bottom: 10px;
+}
+
+input[type="text"] {
+    border-left: 5px solid #ccc;
+}
+
+input[type="tel"] {
+    border-left: 5px solid #ccc;
+}
+
+input[type="email"] {
+    border-left: 5px solid #ccc;
+}
+
+input[type="number"] {
+    border-left: 5px solid #ccc;
+}
+
+input[type="submit"]:active {
+    transform: translate(2px);
+}
+
+input:focus {
+    outline: none;
+    border-color: #d3cdeb;
+    box-shadow: 0 0 7px rgba(255, 140, 0, 0.5);
+}
+
+input, select, textarea, button {
+  border-radius: var(--radius-sm);
+}
+
+option[value="select"] {
+    text-align: center;
+}
+
+button {
+    border: none;
+}
+
+.botao:active {
+    transform: translateY(2px);
+}
+
+button:hover {
+    background-color: #ebddcd;
+    cursor: pointer;
+    transform: scale(1.1)
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.forms {
+    border-color: #e5d5c1;
+    padding: 10px 10px;
+    margin: 10px;
+}
+
+.footer {
+background-color: #222;
+text-align: center;
+padding: 30px 20px;
+margin-top: 50px;
+border-top: 2px solid #444;
+}
+
+.footer p {
+margin-bottom: 10px;
+font-size: 0.9em;
+color: aliceblue;
+}
+
+/* =========================================
+   1. BOTÃO FLUTUANTE WHATSAPP
+   ========================================= */
+.btn-whatsapp {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 1100;
+    transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+    transform: scale(1.08);
+}
+
+/* =========================================
+   2. BOTÃO VOLTAR AO TOPO (ACIMA DO WHATSAPP)
+   ========================================= */
+.btn-topo {
+    position: fixed;
+    bottom: 96px; /* Fica posicionado logo acima do botão do WhatsApp */
+    right: 30px;
+    width: 48px;
+    height: 48px;
+    background-color: #d97724; /* Laranja da identidade visual da padaria */
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    z-index: 1099;
+
+    /* Começa invisível e sem clique até o usuário rolar a página */
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+    transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease, background-color 0.2s;
+}
+
+.btn-topo.visivel {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.btn-topo:hover {
+    background-color: #5c3317; /* Marrom café ao passar o mouse */
+}
+
+/* =========================================
+   3. MENU LATERAL E MODAL OVERLAY
+   ========================================= */
+.btn-menu-lateral {
+    background-color: #5c3317;
+    color: #fff8ee;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-menu-lateral:hover {
+    background-color: #d97724;
+}
+
+/* Fundo escuro tipo modal atrás do menu lateral */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(35, 18, 8, 0.6);
+    z-index: 1200;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.modal-overlay.ativo {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Gaveta lateral deslizante */
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    right: -300px; /* Escondido fora da tela à direita */
+    width: 280px;
+    height: 100vh;
+    background-color: rgb(245, 224, 202);
+    box-shadow: -4px 0 15px rgba(0, 0, 0, 0.25);
+    z-index: 1300;
+    padding: 24px;
+    box-sizing: border-box;
+    transition: right 0.35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-lateral.aberto {
+    right: 0; /* Desliza para dentro da tela */
+}
+
+.menu-lateral-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #d97724;
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+}
+
+.menu-lateral-topo h3 {
+    margin: 0;
+    color: #5c3317;
+    font-size: 1.3rem;
+}
+
+.btn-fechar {
+    background: none;
+    border: none;
+    font-size: 2rem;
+    line-height: 1;
+    color: #5c3317;
+    cursor: pointer;
+}
+
+.menu-lateral-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.menu-lateral-links a {
+    text-decoration: none;
+    color: #3b200d;
+    font-size: 1.1rem;
+    font-weight: bold;
+    display: block;
+    padding: 8px 10px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.menu-lateral-links a:hover {
+    background-color: #d97724;
+    color: #ffffff;
+}
